@@ -311,8 +311,10 @@ select {
     font-size: 17px !important;
   }
 }
+
+/* Compact overall interface at normal browser zoom */
 @media (min-width: 1024px) {
-  body {
-    zoom: 0.5;
+  html {
+    font-size: 60%;
   }
 }
