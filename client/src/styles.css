@@ -312,9 +312,9 @@ select {
   }
 }
 
-/* Compact overall interface at normal browser zoom */
+/* Proportional desktop interface scaling */
 @media (min-width: 1024px) {
-  html {
-    font-size: 60%;
+  body {
+    zoom: 0.5;
   }
 }
